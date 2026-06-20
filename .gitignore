@@ -1,0 +1,38 @@
+# === Java / Maven ===
+boke-api/target/
+boke-api/*.class
+boke-api/*.jar
+boke-api/*.war
+boke-api/logs/
+*.log
+
+# === Node / Vite ===
+boke-web/node_modules/
+boke-web/dist/
+boke-web/.vite/
+
+# === 敏感配置（含数据库密码、OSS密钥） ===
+boke-api/src/main/resources/application-dev.yml
+boke-api/src/main/resources/application-prod.yml
+
+# === IDE ===
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# === OS ===
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# === Claude ===
+.claude/
+
+# === 项目临时文件 ===
+*.bak
+*.tmp
+cp.txt
